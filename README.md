@@ -25,7 +25,7 @@ Built a production full-stack app from scratch — auth, file uploads, database,
 **[Digital Products Marketplace](https://github.com/varisiddiqui/DigitalHippo)**  
 Full-stack marketplace for digital products. Built with Next.js 14, TypeScript and tRPC for end-to-end type safety. Has a complete Stripe payment flow, admin dashboard via Payload CMS, and proper auth with email verification.
 
-**[Wanderlust](https://github.com/varisiddiqui/Wanderlust)**  
+**[GuestNest](https://github.com/varisiddiqui/Wanderlust)**  
 Airbnb-style travel booking app. Node.js + MongoDB + Express on the backend, Mapbox for interactive property maps, MVC architecture, full auth and booking workflow.
 
 ---
