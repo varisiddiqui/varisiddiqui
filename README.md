@@ -55,7 +55,7 @@ I spend a good chunk of time here.
 
 - Advanced to Round 2 of **Amazon HackOn 6.0** (48-hour hackathon)
 - **HackVega 2.0 Finalist**
-- Participated in **Adobe India Hackathon '25**
+- Advanced to Round 2 of **Adobe India Hackathon '25**
 - **Accenture Gold Level (iAspire)** certified
 - **Certified Postman Student Expert**
 
