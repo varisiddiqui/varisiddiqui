@@ -2,7 +2,7 @@
 
 ## About Me:
 
-**Final year CSE student at MMMUT Gorakhpur, currently interning at Accenture Mumbai as an Associate Software Engineer. My work there is around Generative AI — specifically building a RAG-based system that lets you query business documents and actually get accurate answers back.**
+**Final year CSE student at MMMUT Gorakhpur, previously interned at Accenture Mumbai as an Associate Software Engineer. My work there was around Generative AI — specifically building a RAG-based system that lets you query business documents and actually get accurate answers back.**
 
 **Before Accenture, I was at Kineticore where I built a full-stack app from scratch that went live with real users — auth, file uploads, database design, the whole thing.**
 
@@ -13,7 +13,7 @@
 ## Experience:
 
 **Accenture** — Associate Software Engineer Intern *(May 2026 – July 2026)*  
-Building a GenAI app using RAG for semantic search across business documents.
+Built a GenAI app using RAG for semantic search across business documents.
 
 **Kineticore Pvt. Ltd.** — Software Developer Intern *(Jan 2026 – Mar 2026)*  
 Built a production full-stack app from scratch — auth, file uploads, database, frontend.
